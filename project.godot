@@ -1,0 +1,57 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Sweets Tray"
+config/name_localized={
+"ar": "صينية الحلا",
+"en": "Sweets Tray"
+}
+config/description="Offline Arabic hospitality block-puzzle game on a brass sweets tray."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+config/icon="res://icon.svg"
+
+[autoload]
+
+ThemePalette="*res://scripts/autoload/ThemePalette.gd"
+L10n="*res://scripts/autoload/L10n.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+GameState="*res://scripts/autoload/GameState.gd"
+
+[display]
+
+window/size/viewport_width=720
+window/size/viewport_height=1280
+window/size/resizable=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[gui]
+
+common/snap_controls_to_pixels=true
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+pointing/emulate_mouse_from_touch=true
+
+[internationalization]
+
+rendering/force_right_to_left_layout_direction=false
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.961, 0.914, 0.827, 1)
